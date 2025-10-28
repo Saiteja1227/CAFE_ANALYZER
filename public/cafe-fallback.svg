@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5"/>
+  <path d="M200,120 C200,120 180,100 150,100 C120,100 100,120 100,150 C100,180 120,200 150,200 C180,200 200,180 200,150" fill="none" stroke="#8B4513" stroke-width="8"/>
+  <path d="M200,120 C200,120 220,100 250,100 C280,100 300,120 300,150 C300,180 280,200 250,200 C220,200 200,180 200,150" fill="none" stroke="#8B4513" stroke-width="8"/>
+  <ellipse cx="200" cy="210" rx="60" ry="10" fill="#8B4513"/>
+  <text x="200" y="250" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">Cafe Image</text>
+  <path d="M170,90 C170,90 180,70 200,70 C220,70 230,90 230,90" fill="none" stroke="#8B4513" stroke-width="6"/>
+</svg>
